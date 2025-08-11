@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Count Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+  } 
+  .header{
+    background-color: antiquewhite;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+  .nav{
+    display: flex;
+    align-items: center;
+  }
+  .nav a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+  .cta{
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .main-content{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .contact-form{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  .contact-form h2{
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .contact-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .contact-form input,
+  .contact-form textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  .contact-form button{
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .second-content{
+
+   background-color: #ccc;
+   padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px
+
+  }
+  .second-content.from {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding:10px;
+  }
+  .second-content input{
+    margin: 5px;
+    padding: 10px;
+        border: 1px solid #ccc;
+    border-radius: 5px;
+    
+  }
+  .second-content button{
+    background-color: #007bff;
+    color: #000;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  };
+      
+
+  .footer{
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  } 
+
+</style>
+<body>
+  <header class="header">
+    <div class="logo">Count Us</div>
+    <nav class="nav">
+      <a href="#">Design</a>
+      <a href="#">App</a>
+      <a href="#">Website</a>
+      <a href="#">Marketing</a>
+    </nav>
+    <button class="cta">Count on us</button>
+  </header>
+
+  <main class="main-content">
+    <section class="contact-form">
+      <h2>Contact Us</h2>
+      <form onsubmit="submitForm(); return false;">
+        <input type="text" placeholder="Your name" required>
+        <input type="tel" placeholder="Phone number" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Your message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+<form  class="second-content">
+    <div >
+        <label for="ful name" >ful name</label>
+        <input type="text" placeholder="ful name">
+
+    </div>
+   
+<div>
+    <label for="url" >url
+        <input type="url" placeholder="https">
+    </label>
+
+</div>
+
+<label for="email" >Email
+    <input type= "emil" placeholder="email">
+</label>
+<div>
+<label>age
+<input type="number">
+</label>
+<div>
+    <label>tel
+    <input type="tel" placeholder="tel 96650453291">
+    </label>
+
+</div>
+
+<div>
+    <label>image
+    <input type="file">
+    </label>
+</div>
+
+<div>
+
+<input type="submit" value="Send">
+
+</div>
+<div>
+
+    <input type="reset" value="reset">
+</div>
+
+<div>
+
+<button type="button">click</button>
+
+</div>
+
+</form>
+
+
+  <footer class="footer">
+    <p>All rights reserved to Pro Creative</p>
+  </footer>
+
+  <script>
+    function submitForm() {
+      alert("Form submitted successfully!");
+    }
+  </script>
+</body>
+</html>
